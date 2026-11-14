@@ -1,0 +1,379 @@
+{
+ "cap_nhat": "2026-11-14",
+ "luat": "Chỉ dùng SFX trong thư viện, không tự tạo SFX. Thư mục engine trống thì engine tự tổng hợp → phải đủ 8 loại trước khi render.",
+ "thu_muc_engine": [
+  "whoosh",
+  "impact",
+  "ting",
+  "click",
+  "riser",
+  "shutter",
+  "sparkle",
+  "stop"
+ ],
+ "khong_tu_chen": [
+  "notice",
+  "vui_khong_tu_chen"
+ ],
+ "nguon": {
+  "pixabay": {
+   "thu_muc_may": "Downloads/đăng skibidi/Pixabay SFX",
+   "cdn": "https://cdn.pixabay.com/download/audio/"
+  },
+  "dang_skibidi": {
+   "thu_muc_may": "Downloads/đăng skibidi"
+  }
+ },
+ "sfx": [
+  {
+   "ma": "S01",
+   "nguon": "pixabay",
+   "loai": "impact",
+   "ten": "Boom-bling (biến thể TikTok)",
+   "file": "S01_impact_boom_bling.mp3"
+  },
+  {
+   "ma": "S02",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "Ding (Editing SFX)",
+   "file": "S02_ting_ding.mp3"
+  },
+  {
+   "ma": "S03",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "FX Point",
+   "file": "S03_ting_fx_point.mp3"
+  },
+  {
+   "ma": "S04",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "TikTok pop notification 1",
+   "file": "S04_ting_tiktok_pop1.mp3"
+  },
+  {
+   "ma": "S05",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "TikTok pop notification 2",
+   "file": "S05_ting_tiktok_pop2.mp3"
+  },
+  {
+   "ma": "S06",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "TikTok pop notification 3",
+   "file": "S06_ting_tiktok_pop3.mp3"
+  },
+  {
+   "ma": "S07",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "TikTok pop notification 4",
+   "file": "S07_ting_tiktok_pop4.mp3"
+  },
+  {
+   "ma": "S08",
+   "nguon": "pixabay",
+   "loai": "click",
+   "ten": "Pop notification 01",
+   "file": "S08_click_pop_notif01.mp3"
+  },
+  {
+   "ma": "S09",
+   "nguon": "pixabay",
+   "loai": "click",
+   "ten": "Pop notification 02",
+   "file": "S09_click_pop_notif02.mp3"
+  },
+  {
+   "ma": "S10",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Simple swoosh",
+   "file": "S10_whoosh_simple.mp3"
+  },
+  {
+   "ma": "S11",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "FX swoosh",
+   "file": "S11_whoosh_fx.mp3"
+  },
+  {
+   "ma": "S12",
+   "nguon": "pixabay",
+   "loai": "sparkle",
+   "ten": "Twinkle/Sparkle",
+   "file": "S12_sparkle_twinkle.mp3"
+  },
+  {
+   "ma": "S13",
+   "nguon": "pixabay",
+   "loai": "click",
+   "ten": "Bubble Pop 05",
+   "file": "S13_click_bubble_pop05.mp3"
+  },
+  {
+   "ma": "S14",
+   "nguon": "pixabay",
+   "loai": "click",
+   "ten": "Bubble Pop 04",
+   "file": "S14_click_bubble_pop04.mp3"
+  },
+  {
+   "ma": "S15",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Whoosh Motion",
+   "file": "S15_whoosh_motion.mp3"
+  },
+  {
+   "ma": "S16",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Fast Swoosh 05",
+   "file": "S16_whoosh_fast05.mp3"
+  },
+  {
+   "ma": "S17",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Swish Swoosh Woosh SFX-53",
+   "file": "S17_whoosh_swish53.mp3"
+  },
+  {
+   "ma": "S18",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Fast Swoosh 04",
+   "file": "S18_whoosh_fast04.mp3"
+  },
+  {
+   "ma": "S19",
+   "nguon": "pixabay",
+   "loai": "whoosh",
+   "ten": "Fast Whoosh",
+   "file": "S19_whoosh_fast.mp3"
+  },
+  {
+   "ma": "S20",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "ding",
+   "file": "S20_ting_ding.mp3"
+  },
+  {
+   "ma": "S21",
+   "nguon": "pixabay",
+   "loai": "ting",
+   "ten": "New Notification 09",
+   "file": "S21_ting_notification09.mp3"
+  },
+  {
+   "ma": "S22",
+   "nguon": "pixabay",
+   "loai": "riser",
+   "ten": "Riser (3)",
+   "file": "S22_riser.mp3"
+  },
+  {
+   "ma": "S23",
+   "nguon": "pixabay",
+   "loai": "impact",
+   "ten": "Cinematic Impact Boom 05",
+   "file": "S23_impact_cinematic_boom.mp3"
+  },
+  {
+   "ma": "S24",
+   "nguon": "pixabay",
+   "loai": "impact",
+   "ten": "Ground Impact",
+   "file": "S24_impact_ground.mp3"
+  },
+  {
+   "ma": "S25",
+   "nguon": "pixabay",
+   "loai": "impact",
+   "ten": "Cinematic Impact",
+   "file": "S25_impact_cinematic.mp3"
+  },
+  {
+   "ma": "S26",
+   "nguon": "pixabay",
+   "loai": "stop",
+   "ten": "Vinyl Stop Sound Effect",
+   "file": "S26_stop_vinyl.mp3"
+  },
+  {
+   "ma": "SFX 01",
+   "nguon": "dang_skibidi",
+   "loai": "shutter",
+   "file": "SFX 01 - Camera shutter sound (Kasha).MP3"
+  },
+  {
+   "ma": "SFX 02",
+   "nguon": "dang_skibidi",
+   "loai": "ting",
+   "file": "SFX 02 - Culin light bulb mark.MP3"
+  },
+  {
+   "ma": "SFX 03",
+   "nguon": "dang_skibidi",
+   "loai": "stop",
+   "file": "SFX 03 - Fast forward and stop playing a tape.MP3"
+  },
+  {
+   "ma": "SFX 04",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 04 - 卡通效果35.MP3"
+  },
+  {
+   "ma": "SFX 05",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 05 - 滑稽-96501.MP3"
+  },
+  {
+   "ma": "SFX 06",
+   "nguon": "dang_skibidi",
+   "loai": "ting",
+   "file": "SFX 06 - 叮叮叮.MP3"
+  },
+  {
+   "ma": "SFX 07",
+   "nguon": "dang_skibidi",
+   "loai": "shutter",
+   "file": "SFX 07 - click camera shutter sound single (930).MP3"
+  },
+  {
+   "ma": "SFX 08",
+   "nguon": "dang_skibidi",
+   "loai": "riser",
+   "file": "SFX 08 - Enlarge zoom gigantic buff skill up.MP3"
+  },
+  {
+   "ma": "SFX 09",
+   "nguon": "dang_skibidi",
+   "loai": "impact",
+   "file": "SFX 09 - Japanese drum and bell dodon.MP3"
+  },
+  {
+   "ma": "SFX 10",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 10 - Toy duck (pi-pu-).MP3"
+  },
+  {
+   "ma": "SFX 11",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 11 - 放屁声 动画片.MP3"
+  },
+  {
+   "ma": "SFX 12",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 12 - Po-i cartoon type throwing running away.MP3"
+  },
+  {
+   "ma": "SFX 13",
+   "nguon": "dang_skibidi",
+   "loai": "impact",
+   "file": "SFX 13 - 冲击-997503.MP3"
+  },
+  {
+   "ma": "SFX 14",
+   "nguon": "dang_skibidi",
+   "loai": "sparkle",
+   "file": "SFX 14 - Magic reveal.MP3"
+  },
+  {
+   "ma": "SFX 15",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 15 - 车49.MP3"
+  },
+  {
+   "ma": "SFX 16",
+   "nguon": "dang_skibidi",
+   "loai": "ting",
+   "file": "SFX 16 - You Are Right_01.MP3"
+  },
+  {
+   "ma": "SFX 17",
+   "nguon": "dang_skibidi",
+   "loai": "shutter",
+   "file": "SFX 17 - 相机快门照相声.MP3"
+  },
+  {
+   "ma": "SFX 18",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 18 - Cartoon kiss.MP3"
+  },
+  {
+   "ma": "SFX 19",
+   "nguon": "dang_skibidi",
+   "loai": "impact",
+   "file": "SFX 19 - Impact sound 003 (shudon).MP3"
+  },
+  {
+   "ma": "SFX 20",
+   "nguon": "dang_skibidi",
+   "loai": "click",
+   "file": "SFX 20 - pop! (tapping the mouth with a hand).MP3"
+  },
+  {
+   "ma": "SFX 21",
+   "nguon": "dang_skibidi",
+   "loai": "vui_khong_tu_chen",
+   "file": "SFX 21 - Cartoon bouncing sound 1.MP3"
+  },
+  {
+   "ma": "SFX 22",
+   "nguon": "dang_skibidi",
+   "loai": "ting",
+   "file": "SFX 22 - Money Chakin.MP3"
+  },
+  {
+   "ma": "SFX 23",
+   "nguon": "dang_skibidi",
+   "loai": "whoosh",
+   "file": "SFX 23 - swish_whoosh (large).MP3"
+  },
+  {
+   "ma": "SFX 24",
+   "nguon": "dang_skibidi",
+   "loai": "notice",
+   "file": "SFX 24 - notice, suspense, reasoning_1.MP3"
+  },
+  {
+   "ma": "SFX 25",
+   "nguon": "dang_skibidi",
+   "loai": "notice",
+   "file": "SFX 25 - Sound effect when you notice something.MP3"
+  },
+  {
+   "ma": "SFX 26",
+   "nguon": "dang_skibidi",
+   "loai": "shutter",
+   "file": "SFX 26 - click camera shutter sound single shot.MP3"
+  },
+  {
+   "ma": "SFX 27",
+   "nguon": "dang_skibidi",
+   "loai": "ting",
+   "file": "SFX 27 - Ping Pong Ping Pong! Quiz correct answer.MP3"
+  },
+  {
+   "ma": "SFX 28",
+   "nguon": "dang_skibidi",
+   "loai": "impact",
+   "file": "SFX 28 - Sundon Impact sound.MP3"
+  }
+ ]
+}
