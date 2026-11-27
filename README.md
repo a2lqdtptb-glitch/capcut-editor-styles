@@ -44,3 +44,4 @@ Quy ước code: biến/hàm viết thường hoặc bắt đầu bằng `_` (en
 - 2026-11-13 — tạo repo (skill v3.27): chuyển Luxury, Mix, 10 kiểu note động ra khỏi SKILL.md; thêm `chu.json` (chữ thành biến, bản biến thể) và QA phủ giao diện app.
 - 2026-11-13 — (skill v3.28) thêm thư viện phụ đề `lib/phu_de.py` + `PHU_DE.md` (học từ @song.soonf, @lamdiphuc) và thẻ số liệu `lib/the_so_lieu.py`.
 - 2026-11-14 — (skill v3.29) thêm thư viện SFX `lib/THU_VIEN_SFX.md` + `lib/thu_vien_sfx.json`: chỉ dùng SFX thư viện (54 tiếng: Pixabay S01–S26 + SFX 01–28 trong `đăng skibidi`), không tự tạo SFX; cách tải qua trình duyệt tích hợp khi Pixabay bị chặn.
+- 2026-11-27 — (skill v3.36) note động `go_phim` dùng tiếng gõ phím thư viện (cắt đúng lúc gõ xong), `con_so` dùng tiếng đếm số; chỉ khi engine ≥3.36, engine cũ giữ tiếng như trước.

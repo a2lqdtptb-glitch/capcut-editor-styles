@@ -120,7 +120,7 @@ def _nd_go_phim(nd, K, T, D, a, cy, c, cm, s):
     K = K.upper(); sz = fit(K + '|', FL('oswald'), int(108 * s), TEXT_MAXW - 20); k = _nd_txt(K, 'oswald', sz, c, glow=cm, gs=0.8)
     dsz = int(sz * 0.48); d = _nd_txt(D, 'playfair_it', dsz) if D else None
     tot = k['h'] + (18 + d['h'] if d else 0); ytop = cy - tot / 2; x = TEXT_CX - k['w'] / 2
-    te = _nd_go(nd, K, 'oswald', sz, a, x, ytop, k, key=True, col=c, glow=cm, gs=0.8)
+    te = _nd_go(nd, K, 'oswald', sz, a, x, ytop, k, key=True, col=c, glow=cm, gs=0.8); nd['dai'] = te - a     # tiếng gõ dừng khi gõ xong
     if d: _nd_gian(nd, D, 'playfair_it', dsz, max(a + 0.3, te - 0.15), min(x + k['w'] - d['w'], SAFE_X1 - d['w']), ytop + k['h'] + 18, d, dur=0.36, k0=0.55)
     return ytop
 def _nd_gach_do(nd, K, T, D, a, cy, c, cm, s):
@@ -182,7 +182,7 @@ def _nd_con_so(nd, K, T, D, a, cy, c, cm, s):
     rw = max(r['w'] if r else 0, (d['w'] + 24) if d else 0); tot_w = n['w'] + 18 + rw; x = max(SAFE_X0 - 10, TEXT_CX - tot_w / 2)
     tot = n['h'] + (t['h'] + 14 if t else 0); y = cy - tot / 2; ytop = y
     if t: _nd_tn(nd, t['im'], a, *_nd_pos(t, x + n['w'] * 0.5, y), 'mo_dan', 0.25); y += t['h'] + 14
-    _nd_tn(nd, n['im'], a, *_nd_pos(n, x, y), 'phong_len', 0.45, key=True); rx = x + n['w'] + 18; te = a + 0.2
+    _nd_tn(nd, n['im'], a, *_nd_pos(n, x, y), 'phong_len', 0.45, key=True); nd['dai'] = 0.5; rx = x + n['w'] + 18; te = a + 0.2
     if r: te = _nd_bat(nd, R, 'oswald', rsz, a + 0.18, rx, y + n['h'] * 0.04, r, **kw)
     if d: _nd_tn(nd, d['im'], te, *_nd_pos(d, rx + 22, y + (r['h'] + n['h'] * 0.04 + 6 if r else n['h'] * 0.3)), 'quet', 0.45, z=6)
     W_ = int(tot_w + 40); pts = [(W_ * u, 46 - 40 * u - 26 * math.sin(math.pi * u) * (1 - u)) for u in np.linspace(0, 1, 40)]          # nét cong mảnh dưới con số
@@ -211,6 +211,7 @@ nd_kieu = dict(net_but=_nd_net_but, chong_lop=_nd_chong_lop, go_phim=_nd_go_phim
                nhan_dich_vu=_nd_nhan_dich_vu, but_da_quang=_nd_but_da_quang, con_so=_nd_con_so, khoanh_tron=_nd_khoanh_tron)
 nd_sfx = dict(net_but='sparkle', chong_lop='pop', go_phim='click', gach_do='pop', den_neon='pop', bac_thang='pop', nhan_dich_vu='swoosh',
               but_da_quang='pop', con_so='pop', khoanh_tron='pop')
+nd_sfx_tinh_huong = dict(go_phim='go_phim', con_so='dem_so')      # v3.36 (học từ 3 reel SFX): gõ phím thật, tiếng đếm số
 def note_dong(kieu, khoa, t0, t1, tren=None, duoi=None, cy=480, mau=None, ra='nhoe_tan', sau_nguoi=False, toi_thieu=2.4):
     """NOTE ĐỘNG 10 kiểu (học từ bộ 40 text preset CapCut, 2026-11-13). kieu = net_but | chong_lop | go_phim | gach_do | den_neon |
     bac_thang | nhan_dich_vu | but_da_quang | con_so | khoanh_tron. khoa = từ khóa; tren / duoi = dòng phụ (bảng trong SKILL.md).
@@ -234,4 +235,7 @@ def note_dong(kieu, khoa, t0, t1, tren=None, duoi=None, cy=480, mau=None, ra='nh
         del LAYERS[n0:]; LAYERS.extend(keep)
     if sau_nguoi:
         for L_ in LAYERS[n0:]: L_['behind'] = True
-    if t0 > 0.05: AUTO_SFX.extend([(t0, nd_sfx[kieu], -18)] + nd['sfx'])
+    if t0 > 0.05:
+        if 'cat_sfx' in globals() and kieu in nd_sfx_tinh_huong:     # engine ≥3.36: tiếng thư viện theo tình huống, cắt đúng độ dài
+            AUTO_SFX.extend([(t0, nd_sfx_tinh_huong[kieu], -20, nd.get('dai'))] + nd['sfx'])
+        else: AUTO_SFX.extend([(t0, nd_sfx[kieu], -18)] + nd['sfx'])
